@@ -61,9 +61,16 @@ resin下载地址：
 	http://caucho.com/download/resin-4.0.45.tar.gz
 
 网络相关电子书
+
         http://pan.baidu.com/s/1kTlDi8f
+
 shell相关电子书
+
         链接:http://pan.baidu.com/s/1mg49Taw 密码:yk4b
+
         http://pan.baidu.com/share/link?shareid=175440432&uk=235144927
+
 python基础教程
+
         http://pan.baidu.com/s/1z0Yx4
+
