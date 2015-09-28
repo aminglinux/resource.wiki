@@ -8,7 +8,7 @@ CentOS6.7下载地址：
 
 centos老版本下载地址： 
 
-	http://mirrors.163.com/centos/
+	http://vault.centos.org/
 
 vmware10下载地址：
 
@@ -17,10 +17,12 @@ vmware10下载地址：
 
 mysql下载地址：
 
-	5.1_64位二进制软件包：http://dev.mysql.com/get/Downloads/MySQL-5.1/mysql-5.1.73-linux-x86_64-glibc23.tar.gz
-	5.1_32位二进制软件包：http://dev.mysql.com/get/Downloads/MySQL-5.1/mysql-5.1.73-linux-i686-glibc23.tar.gz
-	5.5_64位二进制软件包：http://dev.mysql.com/get/Downloads/MySQL-5.5/mysql-5.5.45-linux2.6-x86_64.tar.gz
-	5.5_32位二进制软件包：http://dev.mysql.com/get/Downloads/MySQL-5.5/mysql-5.5.45-linux2.6-i686.tar.gz
+	5.1_64位二进制软件包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.72-linux-x86_64-glibc23.tar.gz
+	5.1_32位二进制软件包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.72-linux-i686-glibc23.tar.gz
+	5.5_64位二进制软件包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.45-linux2.6-x86_64.tar.gz
+	5.5_32位二进制软件包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.45-linux2.6-i686.tar.gz
+        5.6_32位二进制：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.26-linux-glibc2.5-i686.tar.gz
+        5.6_64位二进制：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.26-linux-glibc2.5-x86_64.tar.gz
 
 apache下载地址：
 
