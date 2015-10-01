@@ -17,12 +17,12 @@ vmware10下载地址：
 
 mysql下载地址：
 
-	5.1_64位二进制软件包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.72-linux-x86_64-glibc23.tar.gz
-	5.1_32位二进制软件包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.72-linux-i686-glibc23.tar.gz
-	5.5_64位二进制软件包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.45-linux2.6-x86_64.tar.gz
-	5.5_32位二进制软件包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.45-linux2.6-i686.tar.gz
-        5.6_32位二进制：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.26-linux-glibc2.5-i686.tar.gz
-        5.6_64位二进制：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.26-linux-glibc2.5-x86_64.tar.gz
+	5.1_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.72-linux-x86_64-glibc23.tar.gz
+	5.1_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.72-linux-i686-glibc23.tar.gz
+	5.5_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.45-linux2.6-x86_64.tar.gz
+	5.5_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.45-linux2.6-i686.tar.gz
+        5.6_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.26-linux-glibc2.5-i686.tar.gz
+        5.6_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.26-linux-glibc2.5-x86_64.tar.gz
 
 apache下载地址：
 
@@ -40,6 +40,17 @@ php下载地址：
 	5.6源码包：	http://cn2.php.net/get/php-5.6.13.tar.bz2/from/this/mirror
 	5.5源码包：	http://cn2.php.net/get/php-5.5.29.tar.bz2/from/this/mirror
 	5.4源码包：	http://cn2.php.net/get/php-5.4.45.tar.bz2/from/this/mirror
+
+memcache php扩展下载地址： 
+        http://www.lishiming.net/data/attachment/forum/memcache-2.2.3.tgz
+
+memcached下载地址：
+        http://memcached.org/files/memcached-1.4.24.tar.gz
+
+redis下载地址：
+        https://codeload.github.com/antirez/redis/tar.gz/2.8.21  (下载后改名redis-2.8.21.tar.gz)
+redis php扩展下载地址：
+        https://codeload.github.com/phpredis/phpredis/zip/develop （下载后改名phpredis-develop.zip）
 
 pureftp下载地址：
 
