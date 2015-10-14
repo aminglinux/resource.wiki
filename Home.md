@@ -42,6 +42,7 @@ php下载地址：
 	5.6源码包：	http://cn2.php.net/get/php-5.6.13.tar.bz2/from/this/mirror
 	5.5源码包：	http://cn2.php.net/get/php-5.5.29.tar.bz2/from/this/mirror
 	5.4源码包：	http://cn2.php.net/get/php-5.4.45.tar.bz2/from/this/mirror
+    其他版本： http://php.net/releases/
 
 memcache php扩展下载地址： 
         
