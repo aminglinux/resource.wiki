@@ -74,8 +74,8 @@ java JDK下载地址：
 
 tomcat下载地址：
 
-	源码包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-8/v8.0.26/src/apache-tomcat-8.0.26-src.tar.gz
-	二进制软件包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-8/v8.0.26/bin/apache-tomcat-8.0.26.tar.gz
+	源码包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-8/v8.0.28/src/apache-tomcat-8.0.28-src.tar.gz
+	二进制软件包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-8/v8.0.28/bin/apache-tomcat-8.0.28.tar.gz
 
 resin下载地址：
 
