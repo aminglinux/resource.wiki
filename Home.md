@@ -73,9 +73,11 @@ java JDK下载地址：
 	64位源码包：http://download.oracle.com/otn-pub/java/jdk/8u60-b27/jdk-8u60-linux-x64.tar.gz
 
 tomcat下载地址：
-
+  
 	源码包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-8/v8.0.28/src/apache-tomcat-8.0.28-src.tar.gz
 	二进制软件包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-8/v8.0.28/bin/apache-tomcat-8.0.28.tar.gz
+    7版本二进制：http://mirrors.cnnic.cn/apache/tomcat/tomcat-7/v7.0.65/bin/apache-tomcat-7.0.65.tar.gz
+    7版本源码包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-7/v7.0.65/src/apache-tomcat-7.0.65-src.tar.gz
 
 resin下载地址：
 
