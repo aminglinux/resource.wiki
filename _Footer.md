@@ -1,1 +1,1 @@
-[阿铭Linux-最负责的在线linux运维培训](http://www.apelearn.com)
+[阿铭Linux-最负责的在线linux运维培训](http://www.apelearn.com)    [linux入门教程](http://study.lishiming.net)
