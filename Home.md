@@ -19,17 +19,17 @@ mysql下载地址：
 
 	5.1_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.73-linux-x86_64-glibc23.tar.gz
 	5.1_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.1/mysql-5.1.73-linux-i686-glibc23.tar.gz
-	5.5_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.45-linux2.6-x86_64.tar.gz
-	5.5_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.45-linux2.6-i686.tar.gz
-    5.6_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.26-linux-glibc2.5-i686.tar.gz
-    5.6_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.26-linux-glibc2.5-x86_64.tar.gz
-    5.5源码包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.45.tar.gz
-    5.6源码包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.26.tar.gz 
+	5.5_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.47-linux2.6-x86_64.tar.gz
+	5.5_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.47-linux2.6-i686.tar.gz
+    5.6_32位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.27-linux-glibc2.5-i686.tar.gz
+    5.6_64位二进制包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz
+    5.5源码包：http://mirrors.sohu.com/mysql/MySQL-5.5/mysql-5.5.47.tar.gz
+    5.6源码包：http://mirrors.sohu.com/mysql/MySQL-5.6/mysql-5.6.27.tar.gz 
 
 apache下载地址：
 
 	2.2源码包：	http://mirrors.cnnic.cn/apache/httpd/httpd-2.2.31.tar.gz
-	2.4源码包：	http://mirrors.cnnic.cn/apache/httpd/httpd-2.4.16.tar.gz
+	2.4源码包：	http://mirrors.cnnic.cn/apache/httpd/httpd-2.4.18.tar.gz
 
 nginx下载地址：
 
@@ -67,17 +67,14 @@ pureftp下载地址：
 
 java JDK下载地址：
 
-	32位rpm安装包：http://download.oracle.com/otn-pub/java/jdk/8u60-b27/jdk-8u60-linux-i586.rpm
-	32位源码包：http://download.oracle.com/otn-pub/java/jdk/8u60-b27/jdk-8u60-linux-i586.tar.gz
-	64位rpm安装包：http://download.oracle.com/otn-pub/java/jdk/8u60-b27/jdk-8u60-linux-x64.rpm
-	64位源码包：http://download.oracle.com/otn-pub/java/jdk/8u60-b27/jdk-8u60-linux-x64.tar.gz
+	http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 tomcat下载地址：
   
-	源码包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-8/v8.0.28/src/apache-tomcat-8.0.28-src.tar.gz
-	二进制软件包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-8/v8.0.28/bin/apache-tomcat-8.0.28.tar.gz
-    7版本二进制：http://mirrors.cnnic.cn/apache/tomcat/tomcat-7/v7.0.65/bin/apache-tomcat-7.0.65.tar.gz
-    7版本源码包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-7/v7.0.65/src/apache-tomcat-7.0.65-src.tar.gz
+	源码包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-8/v8.0.30/src/apache-tomcat-8.0.30-src.tar.gz
+	二进制软件包：http://apache.fayea.com/tomcat/tomcat-8/v8.0.30/bin/apache-tomcat-8.0.30.tar.gz
+    7版本二进制：http://mirrors.cnnic.cn/apache/tomcat/tomcat-7/v7.0.67/bin/apache-tomcat-7.0.67.tar.gz
+    7版本源码包：http://mirrors.cnnic.cn/apache/tomcat/tomcat-7/v7.0.67/src/apache-tomcat-7.0.67-src.tar.gz
 
 resin下载地址：
 
