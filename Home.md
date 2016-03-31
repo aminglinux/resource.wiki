@@ -46,7 +46,7 @@ php下载地址：
 
 memcache php扩展下载地址： 
         
-        http://www.lishiming.net/data/attachment/forum/memcache-2.2.3.tgz
+        http://www.apelearn.com/bbs/data/attachment/forum/memcache-2.2.3.tgz
 
 memcached下载地址：
 
