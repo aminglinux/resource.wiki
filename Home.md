@@ -68,7 +68,7 @@ pureftp下载地址：
         http://down.anxia.com/pure-ftpd-1.0.42.tar.gz（这个国内地址，下载速度噌噌的）
 
 java JDK下载地址：
-
+        同学提供的下载地址（1.8 32位） http://pirate.oss-cn-shenzhen.aliyuncs.com/jdk-8u31-linux-i586.tar.gz
 	http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 tomcat下载地址：
