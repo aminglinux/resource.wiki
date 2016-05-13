@@ -60,6 +60,9 @@ redis php扩展下载地址：
         
         https://codeload.github.com/phpredis/phpredis/zip/develop （下载后改名phpredis-develop.zip）
 
+mongodb php扩展下载地址：
+    https://github.com/mongodb/mongo-php-driver-legacy/archive/master.zip
+
 pureftp下载地址：
 
 	https://download.pureftpd.org/pub/pure-ftpd/releases/pure-ftpd-1.0.42.tar.bz2
