@@ -66,15 +66,15 @@ mongodb php扩展下载地址：
 
 pureftp下载地址：
 
-	https://download.pureftpd.org/pub/pure-ftpd/releases/pure-ftpd-1.0.42.tar.bz2
-	https://download.pureftpd.org/pub/pure-ftpd/releases/pure-ftpd-1.0.42.tar.gz
-
-        http://down.anxia.com/pure-ftpd-1.0.42.tar.gz（这个国内地址，下载速度噌噌的）
+    https://download.pureftpd.org/pub/pure-ftpd/releases/pure-ftpd-1.0.42.tar.bz2
+    https://download.pureftpd.org/pub/pure-ftpd/releases/pure-ftpd-1.0.42.tar.gz
+    http://down.anxia.com/pure-ftpd-1.0.42.tar.gz（这个国内地址，下载速度噌噌的）
 
 java JDK下载地址：
         
-	http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-        同学提供的下载地址（1.8 32位） http://pirate.oss-cn-shenzhen.aliyuncs.com/jdk-8u31-linux-i586.tar.gz
+    1.8版本 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+    同学提供的下载地址（1.8 32位） http://pirate.oss-cn-shenzhen.aliyuncs.com/jdk-8u31-linux-i586.tar.gz
+    1.7版本下载地址  http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
 tomcat下载地址：
   
