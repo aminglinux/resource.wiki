@@ -7,6 +7,9 @@ CentOS6.8下载地址：
 
 	64位 http://mirrors.sohu.com/centos/6.8/isos/x86_64/CentOS-6.8-x86_64-bin-DVD1.iso
 
+centos6.5 64位下载地址： 
+    http://pan.baidu.com/s/1sl5r02T
+
 centos老版本下载地址： 
 
 	http://vault.centos.org/
